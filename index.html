@@ -10,14 +10,54 @@
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="OpenHistory — Dawn Studio">
 <meta name="twitter:description" content="Your past, readable at a glance."><meta name="twitter:image" content="https://openhistory.dawnstudio.app/og.png">
 <link rel="canonical" href="https://openhistory.dawnstudio.app/"><link rel="icon" type="image/svg+xml" href="/favicon.svg">
-<style>*{box-sizing:border-box}html,body{margin:0;padding:0}body{background:#0b0b10;color:#f2f0ea;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC",sans-serif;line-height:1.65}a{color:#c8aa5a;text-decoration:none}header,footer{max-width:960px;margin:0 auto;padding:18px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header{border-bottom:1px solid #26262e}footer{border-top:1px solid #26262e;color:#9a97a3;font-size:14px}main{max-width:960px;margin:0 auto;padding:24px 20px 56px;min-width:0}h1{font-size:clamp(32px,7vw,60px);line-height:1.1;margin:26px 0 8px;overflow-wrap:anywhere}.name{color:#c8aa5a;font-weight:700;letter-spacing:.14em;text-transform:uppercase}.sub{font-size:clamp(17px,3.4vw,22px);color:#d8d5cc;max-width:640px;overflow-wrap:anywhere}h2{font-size:24px;margin:42px 0 10px;color:#c8aa5a}p,li{max-width:680px;overflow-wrap:anywhere}.status{display:inline-block;max-width:100%;border:1px solid #c8aa5a;color:#c8aa5a;border-radius:999px;padding:6px 14px;font-size:14px;margin-top:16px;overflow-wrap:anywhere}button.lang{background:#1a1a22;color:#f2f0ea;border:1px solid #34343e;border-radius:999px;padding:6px 14px;cursor:pointer}</style></head>
-<body><header><a href="https://dawnstudio.app/" style="color:#f2f0ea;font-weight:800;letter-spacing:.04em">DAWN STUDIO</a><button class="lang" id="langBtn" type="button">繁中</button></header>
+<style>*{box-sizing:border-box}html,body{margin:0;padding:0}body{background:#0b0b10;color:#f2f0ea;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC",sans-serif;line-height:1.65}a{color:#c8aa5a;text-decoration:none}main{max-width:960px;margin:0 auto;padding:24px 20px 56px;min-width:0}h1{font-size:clamp(32px,7vw,60px);line-height:1.1;margin:26px 0 8px;overflow-wrap:anywhere}.name{color:#c8aa5a;font-weight:700;letter-spacing:.14em;text-transform:uppercase}.sub{font-size:clamp(17px,3.4vw,22px);color:#d8d5cc;max-width:640px;overflow-wrap:anywhere}h2{font-size:24px;margin:42px 0 10px;color:#c8aa5a}p,li{max-width:680px;overflow-wrap:anywhere}.status{display:inline-block;max-width:100%;border:1px solid #c8aa5a;color:#c8aa5a;border-radius:999px;padding:6px 14px;font-size:14px;margin-top:16px;overflow-wrap:anywhere}button.lang{background:#1a1a22;color:#f2f0ea;border:1px solid #34343e;border-radius:999px;padding:6px 14px;cursor:pointer}</style><!--dawn-chrome:style-->
+<style data-dawn-chrome="style" data-v="1">
+header.dawn-header[data-dawn-chrome],footer.dawn-footer[data-dawn-chrome]{box-sizing:border-box;display:block;position:relative;width:100%;max-width:none;min-height:0;margin:0;padding:14px var(--dawn-pad,20px);background:var(--dawn-bg,transparent);color:inherit;font:inherit;border:0;flex:none}
+header.dawn-header[data-dawn-chrome]{margin-bottom:var(--dawn-gap,0);border-bottom:1px solid var(--dawn-line,color-mix(in srgb,currentColor 14%,transparent))}
+header.dawn-header--fixed[data-dawn-chrome]{position:fixed;top:0;left:0;right:0;z-index:50;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+header.dawn-header--sticky[data-dawn-chrome]{position:sticky;top:0;z-index:50;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.dawn-header__inner,.dawn-footer__inner{max-width:var(--dawn-max,1080px);margin:0 auto}
+.dawn-header__inner{display:flex;align-items:center;flex-wrap:wrap;gap:10px 22px;min-height:44px}
+.dawn-header[data-dawn-chrome] .dawn-header__brand{display:inline-flex;align-items:center;gap:10px;margin-right:auto;color:inherit;font-weight:800;letter-spacing:.02em;text-decoration:none;white-space:nowrap}
+.dawn-header__brand img{width:32px;height:32px;border-radius:8px;flex:none}
+.dawn-header__nav{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0;padding:0}
+.dawn-header[data-dawn-chrome] .dawn-header__nav a{color:inherit;opacity:.75;font-weight:600;text-decoration:none;white-space:nowrap}
+.dawn-header[data-dawn-chrome] .dawn-header__nav a:hover,.dawn-header[data-dawn-chrome] .dawn-header__nav a:focus-visible{opacity:1;color:var(--dawn-accent,inherit)}
+.dawn-header__actions{display:flex;align-items:center;gap:8px}
+@media (max-width:640px){.dawn-header__nav{order:3;width:100%;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}}
+footer.dawn-footer[data-dawn-chrome]{margin-top:48px;padding-top:26px;padding-bottom:40px;border-top:1px solid var(--dawn-line,color-mix(in srgb,currentColor 14%,transparent));font-size:.875rem;line-height:1.6}
+.dawn-footer__inner{display:flex;flex-direction:column;gap:10px}
+.dawn-footer[data-dawn-chrome] p{margin:0;color:inherit}
+.dawn-footer__links,.dawn-footer__fleet{display:flex;flex-wrap:wrap;gap:4px 16px;margin:0;padding:0}
+.dawn-footer[data-dawn-chrome] a{color:inherit;opacity:.75;text-decoration:none}
+.dawn-footer[data-dawn-chrome] a:hover,.dawn-footer[data-dawn-chrome] a:focus-visible{opacity:1;color:var(--dawn-accent,inherit)}
+.dawn-footer[data-dawn-chrome] .dawn-footer__fleet a:first-child{font-weight:700;opacity:.9}
+.dawn-footer[data-dawn-chrome] .dawn-footer__legal{opacity:.6}
+</style>
+<!--/dawn-chrome:style-->
+</head>
+<body><!--dawn-chrome:header-->
+<header class="dawn-header" data-dawn-chrome="header" style="--dawn-accent:#c8aa5a;--dawn-max:920px;--dawn-line:#26262e">
+  <div class="dawn-header__inner">
+    <a class="dawn-header__brand" href="/" aria-label="OpenHistory home"><img src="/favicon.svg" alt="" width="32" height="32"><span>OpenHistory</span></a>
+    <div class="dawn-header__actions"><button class="lang" id="langBtn" type="button">繁中</button></div>
+  </div>
+</header>
+<!--/dawn-chrome:header-->
 <main><div class="name">OpenHistory</div><h1>Your past, readable at a glance.</h1>
 <div class="status">STATUS · <span data-en="Live-initialized 2026-11-25. First slice: founding timeline below, from dated records in Dawn memory." data-zh="Live-initialized 2026-11-25. First slice: founding timeline below, from dated records in Dawn memory."></span></div>
 <h2>END GOAL</h2><p data-en="Turn a person's own timestamped records into a readable history: one timeline, searchable, honest about sources. Dogfood #1 is Hector's own history view, built from his timestamped records. Paired with OpenFuture — the past read clearly, the future written deliberately." data-zh="將一個人自己嘅 timestamped records 變成可讀嘅歷史：一條 timeline、可搜尋、來源誠實。Dogfood #1 係 Hector 本人嘅 history view，由佢嘅 timestamped records 建成。與 OpenFuture 成對——過去讀得清，未來寫得 deliberate。"></p>
 <h2>ROADMAP</h2><ol><li>v0 live-init + Hector timeline slice (this page)</li><li>Ingest: chats, commits, memory notes — timestamped only</li><li>Search + era views</li><li>OpenFuture pair link: plans join the same timeline</li></ol>
 <h2>First slice — the founding timeline (from dated records)</h2><ol><li><b>2020-09-01</b> — GitHub account @hectorchanht created; first pushes begin.</li><li><b>2026-10-10</b> — Dawn Studio founded as the company behind all the apps.</li><li><b>2026-11-19</b> — OpenMusic doctrines become the Dawn reference standard.</li><li><b>2026-11-24</b> — All Dawn projects live-initialized in one sweep: 31 dead domains shipped live in a day.</li><li><b>2026-11-25</b> — OpenHistory founded; this timeline is dogfood #1.</li></ol>
-</main><footer><span>OpenHistory · Dawn Studio · Built in the open by one human + AI</span><a href="https://dawnstudio.app/">dawnstudio.app</a></footer>
+</main><!--dawn-chrome:footer-->
+<footer class="dawn-footer" data-dawn-chrome="footer" style="--dawn-accent:#c8aa5a;--dawn-max:920px;--dawn-line:#26262e">
+  <div class="dawn-footer__inner">
+    <p class="dawn-footer__product"><strong>OpenHistory</strong> · a Dawn Studio product</p>
+    <nav class="dawn-footer__fleet" aria-label="Dawn Studio"><a href="https://dawnstudio.app/">Dawn Studio</a><a href="https://dawnstudio.app/apps">Apps</a><a href="https://dawnstudio.app/games">Games</a><a href="https://dawnstudio.app/open">Open Series</a><a href="https://dawnstudio.app/blog">Blog</a><a href="https://dawnstudio.app/changelog">Changelog</a><a href="https://dawnstudio.app/privacy">Privacy</a></nav>
+    <p class="dawn-footer__legal">© 2026 Dawn Studio · Built in the open by one human + AI</p>
+  </div>
+</footer>
+<!--/dawn-chrome:footer-->
 <script>var L="en";var els=document.querySelectorAll("[data-en]");function apply(){els.forEach(function(e){e.textContent=e.getAttribute("data-"+L)});document.getElementById("langBtn").textContent=L==="en"?"繁中":"EN"}document.getElementById("langBtn").onclick=function(){L=L==="en"?"zh":"en";apply()};apply();</script>
 <!-- Dawn Analytics (PostHog, anonymous, opt-out in footer/settings) -->
 <script>
