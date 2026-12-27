@@ -1,9 +1,11 @@
 # OpenHistory
 
-**Your past, readable at a glance.**
+**[繁體中文](README.md) | [English](README.en.md)**
 
-A Dawn Studio project — live at https://openhistory.dawnstudio.app
+**你的過去，一目了然。**
 
-Source of the live-initialized landing page; the page itself carries the project's END GOAL, ROADMAP and current STATUS.
+Dawn Studio 項目，網站已上線：https://openhistory.dawnstudio.app
 
-Built in the open by one human + AI — Dawn Studio.
+此 repo 為已上線並初始化之 landing page 原始碼；項目的 END GOAL、ROADMAP 及現時 STATUS 均載於該頁面。
+
+由一人與 AI 公開建造 — Dawn Studio。
