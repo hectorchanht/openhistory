@@ -40,6 +40,7 @@ footer.dawn-footer[data-dawn-chrome]{margin-top:48px;padding-top:26px;padding-bo
 .dawn-footer[data-dawn-chrome] .dawn-footer__legal{opacity:.6}
 </style>
 <!--/dawn-chrome:style-->
+<script src="https://dawnstudio.app/lib/dawn-lang/v1/dawn-lang.js" data-langs="en,zh" data-click="#langBtn"></script>
 </head>
 <body><!--dawn-chrome:header-->
 <header class="dawn-header" data-dawn-chrome="header" style="--dawn-accent:var(--ink-gold);--dawn-max:920px;--dawn-line:var(--line)">
@@ -63,7 +64,7 @@ footer.dawn-footer[data-dawn-chrome]{margin-top:48px;padding-top:26px;padding-bo
   </div>
 </footer>
 <!--/dawn-chrome:footer-->
-<script>var L="en";var els=document.querySelectorAll("[data-en]");function apply(){els.forEach(function(e){e.textContent=e.getAttribute("data-"+L)});document.getElementById("langBtn").textContent=L==="en"?"繁中":"EN"}document.getElementById("langBtn").onclick=function(){L=L==="en"?"zh":"en";apply()};apply();</script>
+<script>var L="en";var els=document.querySelectorAll("[data-en]");function apply(){document.documentElement.lang=L==="zh"?"zh-Hant":"en";els.forEach(function(e){e.textContent=e.getAttribute("data-"+L)});document.getElementById("langBtn").textContent=L==="en"?"繁中":"EN"}document.getElementById("langBtn").onclick=function(){L=L==="en"?"zh":"en";apply()};apply();</script>
 <!-- Dawn Analytics (PostHog, anonymous, opt-out in footer/settings) -->
 <script>
 /* Dawn Game Analytics — shared fleet module (SINGLE SOURCE, do not fork per game).
